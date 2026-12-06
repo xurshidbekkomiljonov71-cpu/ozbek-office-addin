@@ -1,7 +1,6 @@
 $ErrorActionPreference = 'Stop'
 Write-Host 'OZBEK Office Add-in - GitHub Pages manzilini sozlash' -ForegroundColor Cyan
-$ownerInput = Read-Host 'GitHub foydalanuvchi nomingiz (Enter = xurshidbekkomiljonov71-cpu)'
-$owner = if ([string]::IsNullOrWhiteSpace($ownerInput)) { 'xurshidbekkomiljonov71-cpu' } else { $ownerInput }
+$owner = Read-Host 'GitHub foydalanuvchi nomingiz (username)'
 $repo = Read-Host 'Repository nomi (Enter = ozbek-office-addin)'
 if ([string]::IsNullOrWhiteSpace($owner)) { throw 'GitHub username kiritilmadi.' }
 if ([string]::IsNullOrWhiteSpace($repo)) { $repo = 'ozbek-office-addin' }
