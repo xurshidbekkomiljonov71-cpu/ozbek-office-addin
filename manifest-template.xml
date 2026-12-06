@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OfficeApp xmlns="http://schemas.microsoft.com/office/appforoffice/1.1"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xmlns:bt="http://schemas.microsoft.com/office/officeappbasictypes/1.0"
+ xsi:type="TaskPaneApp">
+  <Id>8b4ea777-5e20-4e65-9d2a-60a8f3dc40c1</Id>
+  <Version>1.0.0.0</Version>
+  <ProviderName>Xurşidbek Komiljonov</ProviderName>
+  <DefaultLocale>uz-UZ</DefaultLocale>
+  <DisplayName DefaultValue="ÖZBEK — Yangi Alifbo Konvertori"/>
+  <Description DefaultValue="Word, Excel va PowerPoint uchun o‘zbek yangi alifbo konvertori. Matn hujjat ichida qayta ishlanadi."/>
+  <IconUrl DefaultValue="{{BASE_URL}}/assets/icon-32.png"/>
+  <HighResolutionIconUrl DefaultValue="{{BASE_URL}}/assets/icon-80.png"/>
+  <SupportUrl DefaultValue="{{BASE_URL}}/README_UZ.md"/>
+  <AppDomains>
+    <AppDomain>{{BASE_DOMAIN}}</AppDomain>
+  </AppDomains>
+  <Hosts>
+    <Host Name="Document"/>
+    <Host Name="Workbook"/>
+    <Host Name="Presentation"/>
+  </Hosts>
+  <DefaultSettings>
+    <SourceLocation DefaultValue="{{BASE_URL}}/taskpane.html"/>
+  </DefaultSettings>
+  <Permissions>ReadWriteDocument</Permissions>
+  <VersionOverrides xmlns="http://schemas.microsoft.com/office/taskpaneappversionoverrides" xsi:type="VersionOverridesV1_0">
+    <Hosts>
+      <Host xsi:type="Document">
+        <DesktopFormFactor>
+          <ExtensionPoint xsi:type="PrimaryCommandSurface">
+            <OfficeTab id="TabHome">
+              <Group id="OzbekWordGroup"><Label resid="Group.Label"/><Icon><bt:Image size="16" resid="Icon.16"/><bt:Image size="32" resid="Icon.32"/></Icon>
+                <Control xsi:type="Button" id="OzbekWordButton"><Label resid="Button.Label"/><Supertip><Title resid="Button.Label"/><Description resid="Button.Description"/></Supertip><Icon><bt:Image size="16" resid="Icon.16"/><bt:Image size="32" resid="Icon.32"/></Icon><Action xsi:type="ShowTaskpane"><TaskpaneId>OzbekTaskpaneWord</TaskpaneId><SourceLocation resid="Taskpane.Url"/></Action></Control>
+              </Group>
+            </OfficeTab>
+          </ExtensionPoint>
+        </DesktopFormFactor>
+      </Host>
+      <Host xsi:type="Workbook">
+        <DesktopFormFactor>
+          <ExtensionPoint xsi:type="PrimaryCommandSurface">
+            <OfficeTab id="TabHome">
+              <Group id="OzbekExcelGroup"><Label resid="Group.Label"/><Icon><bt:Image size="16" resid="Icon.16"/><bt:Image size="32" resid="Icon.32"/></Icon>
+                <Control xsi:type="Button" id="OzbekExcelButton"><Label resid="Button.Label"/><Supertip><Title resid="Button.Label"/><Description resid="Button.Description"/></Supertip><Icon><bt:Image size="16" resid="Icon.16"/><bt:Image size="32" resid="Icon.32"/></Icon><Action xsi:type="ShowTaskpane"><TaskpaneId>OzbekTaskpaneExcel</TaskpaneId><SourceLocation resid="Taskpane.Url"/></Action></Control>
+              </Group>
+            </OfficeTab>
+          </ExtensionPoint>
+        </DesktopFormFactor>
+      </Host>
+      <Host xsi:type="Presentation">
+        <DesktopFormFactor>
+          <ExtensionPoint xsi:type="PrimaryCommandSurface">
+            <OfficeTab id="TabHome">
+              <Group id="OzbekPowerPointGroup"><Label resid="Group.Label"/><Icon><bt:Image size="16" resid="Icon.16"/><bt:Image size="32" resid="Icon.32"/></Icon>
+                <Control xsi:type="Button" id="OzbekPowerPointButton"><Label resid="Button.Label"/><Supertip><Title resid="Button.Label"/><Description resid="Button.Description"/></Supertip><Icon><bt:Image size="16" resid="Icon.16"/><bt:Image size="32" resid="Icon.32"/></Icon><Action xsi:type="ShowTaskpane"><TaskpaneId>OzbekTaskpanePowerPoint</TaskpaneId><SourceLocation resid="Taskpane.Url"/></Action></Control>
+              </Group>
+            </OfficeTab>
+          </ExtensionPoint>
+        </DesktopFormFactor>
+      </Host>
+    </Hosts>
+    <Resources>
+      <bt:Images>
+        <bt:Image id="Icon.16" DefaultValue="{{BASE_URL}}/assets/icon-16.png"/>
+        <bt:Image id="Icon.32" DefaultValue="{{BASE_URL}}/assets/icon-32.png"/>
+        <bt:Image id="Icon.80" DefaultValue="{{BASE_URL}}/assets/icon-80.png"/>
+      </bt:Images>
+      <bt:Urls><bt:Url id="Taskpane.Url" DefaultValue="{{BASE_URL}}/taskpane.html"/></bt:Urls>
+      <bt:ShortStrings>
+        <bt:String id="Group.Label" DefaultValue="ÖZBEK — Yangi alifbo"/>
+        <bt:String id="Button.Label" DefaultValue="ÖZBEK konvertori"/>
+      </bt:ShortStrings>
+      <bt:LongStrings>
+        <bt:String id="Button.Description" DefaultValue="Tanlangan matn, katak yoki slayd matnini yangi o‘zbek alifbosiga o‘tkazish oynasini ochadi."/>
+      </bt:LongStrings>
+    </Resources>
+  </VersionOverrides>
+</OfficeApp>

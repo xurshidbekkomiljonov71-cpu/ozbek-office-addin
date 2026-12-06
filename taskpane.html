@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ÖZBEK — Office konvertori</title>
+  <link rel="stylesheet" href="taskpane.css">
+  <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+  <script defer src="taskpane.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-mark">ÖZ</div>
+    <div class="brand-copy">
+      <h1>ÖZBEK</h1>
+      <p>Yangi alifbo konvertori · Office Add-in</p>
+    </div>
+    <span id="connectionBadge" class="badge">Ulanmoqda…</span>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>Hujjat matnini yangi alifboga o‘tkazing</h2>
+      <p>Matn Office dasturining o‘zida qayta ishlanadi. Hujjat matni serverga yuborilmaydi.</p>
+    </section>
+
+    <section class="panel controls">
+      <label for="sourceMode">Manba yozuvi</label>
+      <select id="sourceMode">
+        <option value="auto">Avtomatik aniqlash</option>
+        <option value="cyrillic">Eski kirill</option>
+        <option value="latin">Eski lotin</option>
+      </select>
+      <div class="button-row">
+        <button id="readSelection" class="button secondary">Tanlangan matnni olish</button>
+        <button id="convertPreview" class="button primary">Konvertatsiya qilish</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="field-heading">
+        <label for="sourceText">Manba matni</label>
+        <span id="charCount" class="muted">0 belgi</span>
+      </div>
+      <textarea id="sourceText" rows="7" maxlength="100000" placeholder="Word, Excel yoki PowerPoint'da matnni belgilang va ‘Tanlangan matnni olish’ tugmasini bosing. Yoki matnni shu yerga kiriting."></textarea>
+      <div class="field-heading output-heading">
+        <label for="resultText">Yangi alifbodagi natija</label>
+        <button id="copyResult" class="small-button" type="button">Nusxalash</button>
+      </div>
+      <textarea id="resultText" rows="7" readonly placeholder="Konvertatsiya natijasi shu yerda ko‘rinadi."></textarea>
+    </section>
+
+    <section class="panel actions">
+      <h3>Hujjatga qo‘llash</h3>
+      <button id="applySelection" class="button primary full">Natijani tanlangan joyga qo‘yish</button>
+      <button id="convertWhole" class="button secondary full">Butun hujjat / varaq / taqdimotni o‘zgartirish</button>
+      <p class="note"><strong>Diqqat:</strong> avval nusxada sinab ko‘ring. Word va PowerPoint'da matnni to‘liq almashtirish ayrim matn ichidagi turli shrift yoki formatlarni soddalashtirishi mumkin. Excel'da format va formulalar saqlanadi; faqat matnli kataklar o‘zgartiriladi.</p>
+    </section>
+
+    <div id="status" class="status" role="status" aria-live="polite">Office dasturi aniqlanmoqda…</div>
+  </main>
+
+  <footer>
+    <div>Muallif: <strong>Xurşidbek Komiljonov</strong></div>
+    <div>ÖZBEK Office Add-in · 1.0.0 Online</div>
+  </footer>
+</body>
+</html>

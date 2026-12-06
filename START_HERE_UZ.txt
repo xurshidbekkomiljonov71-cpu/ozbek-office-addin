@@ -1,0 +1,10 @@
+OZBEK OFFICE ADD-IN ONLINE — TEZ BOSHLASH
+
+1) ZIP ichidagi fayllarni GitHub'dagi PUBLIC `ozbek-office-addin` repository ildiziga joylang.
+2) Repository `main` branch bo'lsin va Settings > Pages > Build and deployment > Source = GitHub Actions tanlangan bo'lsin.
+3) Windowsda `set-pages-url.bat` ni ishga tushiring; GitHub username va repo nomini kiriting.
+4) Yaratilgan `manifest.xml` faylini GitHub repository'ga qayta yuklab commit qiling.
+5) Actions'dagi Pages deploy tugashini kuting va `https://USERNAME.github.io/REPO/taskpane.html` ni tekshiring.
+6) Office'da manifestni Trusted Add-in Catalog / Shared Folder orqali yuklang.
+
+Eslatma: Microsoft Office uchun. WPS Office Office.js bilan kafolatli mos emas; WPS uchun web konvertor (index.html) ishlatiladi yoki alohida WPS plug-in yaratiladi.
